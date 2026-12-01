@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Glossaire | Taste the World</title>
+    <meta name="description" content="Glossaire de Taste the World : la signification des ingrédients, expressions et traditions qui façonnent les cultures culinaires du monde.">
+    <link rel="schema.DC" href="http://purl.org/dc/elements/1.1/">
+    <meta name="author" content="Shayna Mehalleg">
+    <meta name="DC.title" content="Glossaire – Taste the World">
+    <meta name="DC.creator" content="Shayna Mehalleg">
+    <meta name="DC.type" content="Text">
+    <meta name="DC.language" content="fr">
+    <meta name="DC.description" content="Glossaire des ingrédients, expressions et traditions culinaires cités dans Taste the World.">
+    <meta name="DC.date" content="2026-11">
+    <meta name="DC.rights" content="Licence Creative Commons BY-NC-SA 4.0">
+    <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+
+  <body class="page-glossaire">
+    <header class="entete">
+      <img class="logo" src="assets/images/logo.svg" alt="Logo de Taste the World : une cuillère et une fourchette croisées" width="64" height="64">
+      <p class="titre-site">Taste the World</p>
+      <p><a class="retour-carte" href="index.html">← Retour à la carte</a></p>
+    </header>
+
+    <main>
+      <h1>Glossaire</h1>
+      <p class="intro-glossaire">Découvrez la signification des ingrédients, expressions et traditions qui façonnent les cultures culinaires du monde.</p>
+
+      <!-- recherche : le script cache les termes qui ne correspondent pas -->
+      <div class="recherche">
+        <label for="recherche-glossaire">Rechercher un terme</label>
+        <input type="search" id="recherche-glossaire" placeholder="ex. : injera, Pérou, épices…" autocomplete="off">
+      </div>
+
+      <!-- les 104 termes du glossaire, par ordre alphabétique -->
+      <dl class="liste-glossaire">
+        <div class="terme" id="terme-adobong-puti">
+          <dt>Adobong puti</dt>
+          <dd class="terme-pays">Philippines</dd>
+          <dd>Variante de l’adobo préparée sans sauce soja, également appelée adobo blanc.</dd>
+        </div>
+        <div class="terme" id="terme-agbodjama">
+          <dt>Agbodjama</dt>
+          <dd class="terme-pays">Côte d’Ivoire</dd>
+          <dd>Variante de l’attiéké caractérisée par des grains plus gros.</dd>
+        </div>
+        <div class="terme" id="terme-ajvar">
+          <dt>Ajvar</dt>
+          <dd class="terme-pays">Serbie</dd>
+          <dd>Condiment principalement préparé à partir de poivrons.</dd>
+        </div>
+        <div class="terme" id="terme-alloco">
+          <dt>Alloco</dt>
+          <dd class="terme-pays">Côte d’Ivoire</dd>
+          <dd>Bananes plantains découpées puis frites.</dd>
+        </div>
+        <div class="terme" id="terme-aotearoa">
+          <dt>Aotearoa</dt>
+          <dd class="terme-pays">Nouvelle-Zélande</dd>
+          <dd>Nom māori de la Nouvelle-Zélande.</dd>
+        </div>
+        <div class="terme" id="terme-arepa">
+          <dt>Arepa</dt>
+          <dd class="terme-pays">Colombie</dd>
+          <dd>Galette de maïs consommée seule, garnie ou en accompagnement.</dd>
+        </div>
+        <div class="terme" id="terme-bacalhau">
+          <dt>Bacalhau</dt>
+          <dd class="terme-pays">Portugal</dd>
+          <dd>Terme portugais désignant la morue.</dd>
+        </div>
+        <div class="terme" id="terme-banchan">
+          <dt>Banchan</dt>
+          <dd class="terme-pays">Corée du Sud</dd>
+          <dd>Petits accompagnements servis traditionnellement avec le riz.</dd>
+        </div>
+        <div class="terme" id="terme-berbere">
+          <dt>Berbere</dt>
+          <dd class="terme-pays">Éthiopie</dd>
+          <dd>Mélange traditionnel d’épices comprenant notamment du piment.</dd>
+        </div>
+        <div class="terme" id="terme-bogracs">
+          <dt>Bogrács</dt>
+          <dd class="terme-pays">Hongrie</dd>
+          <dd>Chaudron traditionnel utilisé pour cuisiner au-dessus du feu.</dd>
+        </div>
+        <div class="terme" id="terme-bredes">
+          <dt>Brèdes</dt>
+          <dd class="terme-pays">Madagascar</dd>
+          <dd>Ensemble de feuilles végétales comestibles utilisées en cuisine.</dd>
+        </div>
+        <div class="terme" id="terme-brotchen">
+          <dt>Brötchen</dt>
+          <dd class="terme-pays">Allemagne</dd>
+          <dd>Petit pain individuel.</dd>
+        </div>
+        <div class="terme" id="terme-cancha">
+          <dt>Cancha</dt>
+          <dd class="terme-pays">Pérou</dd>
+          <dd>Grains de maïs grillés consommés en accompagnement.</dd>
+        </div>
+        <div class="terme" id="terme-caraotas-negras">
+          <dt>Caraotas negras</dt>
+          <dd class="terme-pays">Venezuela</dd>
+          <dd>Haricots noirs, généralement préparés en sauce.</dd>
+        </div>
+        <div class="terme" id="terme-carne-mechada">
+          <dt>Carne mechada</dt>
+          <dd class="terme-pays">Venezuela</dd>
+          <dd>Viande de bœuf cuite puis effilochée.</dd>
+        </div>
+        <div class="terme" id="terme-ceebu-jen">
+          <dt>Ceebu jën</dt>
+          <dd class="terme-pays">Sénégal</dd>
+          <dd>Expression wolof signifiant « riz au poisson », à l’origine du nom thiéboudiène.</dd>
+        </div>
+        <div class="terme" id="terme-chicharron">
+          <dt>Chicharrón</dt>
+          <dd class="terme-pays">Colombie</dd>
+          <dd>Préparation de porc frite, caractérisée par sa texture croustillante.</dd>
+        </div>
+        <div class="terme" id="terme-chifles">
+          <dt>Chifles</dt>
+          <dd class="terme-pays">Équateur</dd>
+          <dd>Fines chips de banane plantain.</dd>
+        </div>
+        <div class="terme" id="terme-chikwangue">
+          <dt>Chikwangue</dt>
+          <dd class="terme-pays">RDC</dd>
+          <dd>Préparation à base de manioc, généralement cuite dans des feuilles.</dd>
+        </div>
+        <div class="terme" id="terme-chimichurri">
+          <dt>Chimichurri</dt>
+          <dd class="terme-pays">Argentine</dd>
+          <dd>Sauce à base de persil, d’ail, d’huile, de vinaigre et d’épices.</dd>
+        </div>
+        <div class="terme" id="terme-chirashizushi">
+          <dt>Chirashizushi</dt>
+          <dd class="terme-pays">Japon</dd>
+          <dd>Préparation composée d’un bol de riz vinaigré surmonté de différentes garnitures.</dd>
+        </div>
+        <div class="terme" id="terme-choclo">
+          <dt>Choclo</dt>
+          <dd class="terme-pays">Pérou, Chili</dd>
+          <dd>Terme issu du quechua désignant le maïs frais.</dd>
+        </div>
+        <div class="terme" id="terme-chuchaqui">
+          <dt>Chuchaqui</dt>
+          <dd class="terme-pays">Équateur</dd>
+          <dd>Expression locale désignant la gueule de bois.</dd>
+        </div>
+        <div class="terme" id="terme-comal">
+          <dt>Comal</dt>
+          <dd class="terme-pays">Salvador</dd>
+          <dd>Plaque de cuisson traditionnelle utilisée notamment pour les tortillas et les pupusas.</dd>
+        </div>
+        <div class="terme" id="terme-cornicione">
+          <dt>Cornicione</dt>
+          <dd class="terme-pays">Italie</dd>
+          <dd>Bord gonflé de la pizza napolitaine.</dd>
+        </div>
+        <div class="terme" id="terme-csipetke">
+          <dt>Csipetke</dt>
+          <dd class="terme-pays">Hongrie</dd>
+          <dd>Petites pâtes traditionnelles pouvant être incorporées au goulash.</dd>
+        </div>
+        <div class="terme" id="terme-curtido">
+          <dt>Curtido</dt>
+          <dd class="terme-pays">Salvador</dd>
+          <dd>Préparation de chou, de carottes et d’oignons marinés ou légèrement fermentés.</dd>
+        </div>
+        <div class="terme" id="terme-da-a">
+          <dt>Da’a</dt>
+          <dd class="terme-pays">Égypte</dd>
+          <dd>Condiment à base d’ail et de vinaigre.</dd>
+        </div>
+        <div class="terme" id="terme-doro">
+          <dt>Doro</dt>
+          <dd class="terme-pays">Éthiopie</dd>
+          <dd>Mot amharique signifiant « poulet ».</dd>
+        </div>
+        <div class="terme" id="terme-eba">
+          <dt>Eba</dt>
+          <dd class="terme-pays">Nigeria</dd>
+          <dd>Pâte préparée à partir de gari et d’eau chaude.</dd>
+        </div>
+        <div class="terme" id="terme-egusi">
+          <dt>Egusi</dt>
+          <dd class="terme-pays">Nigeria</dd>
+          <dd>Graines comestibles de certaines cucurbitacées, utilisées notamment pour épaissir les sauces.</dd>
+        </div>
+        <div class="terme" id="terme-eje-cafetero">
+          <dt>Eje Cafetero</dt>
+          <dd class="terme-pays">Colombie</dd>
+          <dd>Région colombienne historiquement associée à la production de café.</dd>
+        </div>
+        <div class="terme" id="terme-engagisme">
+          <dt>Engagisme</dt>
+          <dd>Système historique de recrutement de travailleurs sous contrat, notamment dans les territoires coloniaux.</dd>
+        </div>
+        <div class="terme" id="terme-farofa">
+          <dt>Farofa</dt>
+          <dd class="terme-pays">Brésil</dd>
+          <dd>Préparation à base de farine de manioc grillée.</dd>
+        </div>
+        <div class="terme" id="terme-fenugrec">
+          <dt>Fenugrec</dt>
+          <dd class="terme-pays">Inde, Iran</dd>
+          <dd>Plante aromatique dont les graines et les feuilles sont utilisées en cuisine.</dd>
+        </div>
+        <div class="terme" id="terme-festival">
+          <dt>Festival</dt>
+          <dd class="terme-pays">Jamaïque</dd>
+          <dd>Petit pain frit traditionnellement servi en accompagnement.</dd>
+        </div>
+        <div class="terme" id="terme-fonio">
+          <dt>Fonio</dt>
+          <dd class="terme-pays">Guinée</dd>
+          <dd>Céréale ancienne cultivée en Afrique occidentale.</dd>
+        </div>
+        <div class="terme" id="terme-foufou-fufu">
+          <dt>Foufou / Fufu</dt>
+          <dd class="terme-pays">Afrique occidentale et centrale</dd>
+          <dd>Pâte de féculents préparée notamment à partir de manioc, d’igname ou de plantain.</dd>
+        </div>
+        <div class="terme" id="terme-funge">
+          <dt>Funge</dt>
+          <dd class="terme-pays">Angola</dd>
+          <dd>Pâte à base de farine de manioc ou de maïs.</dd>
+        </div>
+        <div class="terme" id="terme-garam-masala">
+          <dt>Garam masala</dt>
+          <dd class="terme-pays">Inde</dd>
+          <dd>Mélange d’épices utilisé dans la cuisine indienne.</dd>
+        </div>
+        <div class="terme" id="terme-garba">
+          <dt>Garba</dt>
+          <dd class="terme-pays">Côte d’Ivoire</dd>
+          <dd>Plat populaire associant attiéké, thon frit, piment et oignons.</dd>
+        </div>
+        <div class="terme" id="terme-gari">
+          <dt>Gari</dt>
+          <dd class="terme-pays">Ghana</dd>
+          <dd>Semoule obtenue à partir de manioc transformé.</dd>
+        </div>
+        <div class="terme" id="terme-giraumon">
+          <dt>Giraumon</dt>
+          <dd class="terme-pays">Haïti</dd>
+          <dd>Variété de courge utilisée notamment dans la soupe joumou.</dd>
+        </div>
+        <div class="terme" id="terme-gochujang">
+          <dt>Gochujang</dt>
+          <dd class="terme-pays">Corée du Sud</dd>
+          <dd>Pâte de piment fermentée.</dd>
+        </div>
+        <div class="terme" id="terme-gravy">
+          <dt>Gravy</dt>
+          <dd class="terme-pays">Australie</dd>
+          <dd>Sauce généralement préparée à partir de jus de cuisson de viande.</dd>
+        </div>
+        <div class="terme" id="terme-gulyas">
+          <dt>Gulyás</dt>
+          <dd class="terme-pays">Hongrie</dd>
+          <dd>Terme hongrois désignant historiquement les gardiens de troupeaux bovins et ayant donné son nom au goulash.</dd>
+        </div>
+        <div class="terme" id="terme-hangi">
+          <dt>Hāngī</dt>
+          <dd class="terme-pays">Nouvelle-Zélande</dd>
+          <dd>Technique traditionnelle māorie de cuisson dans un four creusé dans le sol à l’aide de pierres chauffées.</dd>
+        </div>
+        <div class="terme" id="terme-iftar">
+          <dt>Iftar</dt>
+          <dd class="terme-pays">Tunisie</dd>
+          <dd>Repas marquant la rupture quotidienne du jeûne pendant le Ramadan.</dd>
+        </div>
+        <div class="terme" id="terme-injera">
+          <dt>Injera</dt>
+          <dd class="terme-pays">Éthiopie</dd>
+          <dd>Galette fermentée, traditionnellement préparée à base de teff.</dd>
+        </div>
+        <div class="terme" id="terme-jerk">
+          <dt>Jerk</dt>
+          <dd class="terme-pays">Jamaïque</dd>
+          <dd>Technique traditionnelle d’assaisonnement et de cuisson épicée, souvent associée à une saveur fumée.</dd>
+        </div>
+        <div class="terme" id="terme-kachumbari">
+          <dt>Kachumbari</dt>
+          <dd class="terme-pays">Kenya</dd>
+          <dd>Salade de tomates et d’oignons, parfois relevée de citron et de piment.</dd>
+        </div>
+        <div class="terme" id="terme-kalio">
+          <dt>Kalio</dt>
+          <dd class="terme-pays">Indonésie</dd>
+          <dd>Préparation apparentée au rendang, conservant davantage de sauce.</dd>
+        </div>
+        <div class="terme" id="terme-kefta">
+          <dt>Kefta</dt>
+          <dd class="terme-pays">Maroc</dd>
+          <dd>Préparation à base de viande hachée et assaisonnée.</dd>
+        </div>
+        <div class="terme" id="terme-khacho">
+          <dt>Khacho</dt>
+          <dd class="terme-pays">Géorgie</dd>
+          <dd>Terme géorgien désignant un fromage frais ou caillé.</dd>
+        </div>
+        <div class="terme" id="terme-khoresh">
+          <dt>Khoresh</dt>
+          <dd class="terme-pays">Iran</dd>
+          <dd>Terme désignant une famille de plats mijotés de la cuisine iranienne.</dd>
+        </div>
+        <div class="terme" id="terme-kumara">
+          <dt>Kūmara</dt>
+          <dd class="terme-pays">Nouvelle-Zélande</dd>
+          <dd>Nom māori de la patate douce.</dd>
+        </div>
+        <div class="terme" id="terme-laoka">
+          <dt>Laoka</dt>
+          <dd class="terme-pays">Madagascar</dd>
+          <dd>Terme malgache désignant les préparations qui accompagnent le riz.</dd>
+        </div>
+        <div class="terme" id="terme-lepinja">
+          <dt>Lepinja</dt>
+          <dd class="terme-pays">Serbie</dd>
+          <dd>Pain plat et moelleux traditionnel des Balkans.</dd>
+        </div>
+        <div class="terme" id="terme-los-tres-golpes">
+          <dt>Los tres golpes</dt>
+          <dd class="terme-pays">République dominicaine</dd>
+          <dd>Littéralement « les trois coups ». Association de fromage frit, d’œuf et de salami accompagnant le mangú.</dd>
+        </div>
+        <div class="terme" id="terme-lusophone">
+          <dt>Lusophone</dt>
+          <dd>Qui parle portugais ou appartient à un espace culturel de langue portugaise.</dd>
+        </div>
+        <div class="terme" id="terme-makizushi">
+          <dt>Makizushi</dt>
+          <dd class="terme-pays">Japon</dd>
+          <dd>Sushi roulé dans une feuille d’algue.</dd>
+        </div>
+        <div class="terme" id="terme-malsouka">
+          <dt>Malsouka</dt>
+          <dd class="terme-pays">Tunisie</dd>
+          <dd>Fine feuille de pâte utilisée pour préparer les briks.</dd>
+        </div>
+        <div class="terme" id="terme-maori">
+          <dt>Māori</dt>
+          <dd class="terme-pays">Nouvelle-Zélande</dd>
+          <dd>Peuple autochtone de Nouvelle-Zélande.</dd>
+        </div>
+        <div class="terme" id="terme-maquis">
+          <dt>Maquis</dt>
+          <dd class="terme-pays">Côte d’Ivoire</dd>
+          <dd>Établissement de restauration populaire et convivial.</dd>
+        </div>
+        <div class="terme" id="terme-mawlid">
+          <dt>Mawlid</dt>
+          <dd class="terme-pays">Algérie</dd>
+          <dd>Célébration commémorant la naissance du prophète Mohammed.</dd>
+        </div>
+        <div class="terme" id="terme-mici">
+          <dt>Mici</dt>
+          <dd class="terme-pays">Roumanie</dd>
+          <dd>Mot roumain signifiant littéralement « petits ».</dd>
+        </div>
+        <div class="terme" id="terme-miondo">
+          <dt>Miondo</dt>
+          <dd class="terme-pays">Cameroun</dd>
+          <dd>Préparation traditionnelle à base de manioc, présentée sous forme de fins bâtons.</dd>
+        </div>
+        <div class="terme" id="terme-moutabal">
+          <dt>Moutabal</dt>
+          <dd class="terme-pays">Liban</dd>
+          <dd>Préparation à base d’aubergines, généralement associées à de la pâte de sésame.</dd>
+        </div>
+        <div class="terme" id="terme-naan">
+          <dt>Naan</dt>
+          <dd class="terme-pays">Inde</dd>
+          <dd>Pain plat traditionnel du sous-continent indien.</dd>
+        </div>
+        <div class="terme" id="terme-narezushi">
+          <dt>Narezushi</dt>
+          <dd class="terme-pays">Japon</dd>
+          <dd>Ancienne préparation reposant sur la fermentation du poisson avec du riz.</dd>
+        </div>
+        <div class="terme" id="terme-niebe">
+          <dt>Niébé</dt>
+          <dd class="terme-pays">Ghana</dd>
+          <dd>Légumineuse également connue sous le nom de haricot à œil noir.</dd>
+        </div>
+        <div class="terme" id="terme-nigirizushi">
+          <dt>Nigirizushi</dt>
+          <dd class="terme-pays">Japon</dd>
+          <dd>Portion de riz vinaigré façonnée à la main et surmontée d’une garniture.</dd>
+        </div>
+        <div class="terme" id="terme-niter-kibbeh">
+          <dt>Niter kibbeh</dt>
+          <dd class="terme-pays">Éthiopie</dd>
+          <dd>Beurre clarifié parfumé aux épices.</dd>
+        </div>
+        <div class="terme" id="terme-nori">
+          <dt>Nori</dt>
+          <dd class="terme-pays">Japon</dd>
+          <dd>Algue comestible généralement présentée sous forme de feuilles séchées.</dd>
+        </div>
+        <div class="terme" id="terme-paisa">
+          <dt>Paisa</dt>
+          <dd class="terme-pays">Colombie</dd>
+          <dd>Terme désignant les habitants et la culture d’une région comprenant notamment Antioquia.</dd>
+        </div>
+        <div class="terme" id="terme-parrilla">
+          <dt>Parrilla</dt>
+          <dd class="terme-pays">Argentine</dd>
+          <dd>Grille utilisée pour la cuisson des viandes au-dessus des braises.</dd>
+        </div>
+        <div class="terme" id="terme-picadillo">
+          <dt>Picadillo</dt>
+          <dd class="terme-pays">Costa Rica</dd>
+          <dd>Préparation à base de légumes finement découpés.</dd>
+        </div>
+        <div class="terme" id="terme-pino">
+          <dt>Pino</dt>
+          <dd class="terme-pays">Chili</dd>
+          <dd>Garniture composée principalement de viande hachée et d’oignons.</dd>
+        </div>
+        <div class="terme" id="terme-precolombien">
+          <dt>Précolombien</dt>
+          <dd>Relatif aux civilisations américaines antérieures à l’arrivée de Christophe Colomb en 1492.</dd>
+        </div>
+        <div class="terme" id="terme-pupuseria">
+          <dt>Pupusería</dt>
+          <dd class="terme-pays">Salvador</dd>
+          <dd>Établissement spécialisé dans la préparation et la vente de pupusas.</dd>
+        </div>
+        <div class="terme" id="terme-puri">
+          <dt>Puri</dt>
+          <dd class="terme-pays">Géorgie</dd>
+          <dd>Mot géorgien signifiant « pain ».</dd>
+        </div>
+        <div class="terme" id="terme-rof">
+          <dt>Rof</dt>
+          <dd class="terme-pays">Sénégal</dd>
+          <dd>Farce aromatique composée notamment d’ail et de persil.</dd>
+        </div>
+        <div class="terme" id="terme-sakay">
+          <dt>Sakay</dt>
+          <dd class="terme-pays">Madagascar</dd>
+          <dd>Condiment à base de piment.</dd>
+        </div>
+        <div class="terme" id="terme-salteneria">
+          <dt>Salteñería</dt>
+          <dd class="terme-pays">Bolivie</dd>
+          <dd>Établissement spécialisé dans la vente de salteñas.</dd>
+        </div>
+        <div class="terme" id="terme-sashimi">
+          <dt>Sashimi</dt>
+          <dd class="terme-pays">Japon</dd>
+          <dd>Fines tranches de poisson ou d’autres produits de la mer, généralement servis crus et sans riz.</dd>
+        </div>
+        <div class="terme" id="terme-shito">
+          <dt>Shito</dt>
+          <dd class="terme-pays">Ghana</dd>
+          <dd>Sauce pimentée traditionnelle ghanéenne.</dd>
+        </div>
+        <div class="terme" id="terme-soumbara">
+          <dt>Soumbara</dt>
+          <dd class="terme-pays">Guinée</dd>
+          <dd>Condiment obtenu à partir de graines de néré fermentées.</dd>
+        </div>
+        <div class="terme" id="terme-supra">
+          <dt>Supra</dt>
+          <dd class="terme-pays">Géorgie</dd>
+          <dd>Banquet traditionnel géorgien occupant une place importante dans la vie sociale.</dd>
+        </div>
+        <div class="terme" id="terme-swallows">
+          <dt>Swallows</dt>
+          <dd class="terme-pays">Nigeria</dd>
+          <dd>Terme anglais regroupant les pâtes de féculents utilisées pour recueillir les sauces avec les doigts.</dd>
+        </div>
+        <div class="terme" id="terme-tajadas">
+          <dt>Tajadas</dt>
+          <dd class="terme-pays">Venezuela</dd>
+          <dd>Tranches de banane plantain mûre frites.</dd>
+        </div>
+        <div class="terme" id="terme-tamarin">
+          <dt>Tamarin</dt>
+          <dd class="terme-pays">Thaïlande</dd>
+          <dd>Fruit dont la pulpe possède une saveur acidulée.</dd>
+        </div>
+        <div class="terme" id="terme-tandoor">
+          <dt>Tandoor</dt>
+          <dd class="terme-pays">Inde</dd>
+          <dd>Four traditionnel utilisé notamment pour la cuisson du pain et de la viande.</dd>
+        </div>
+        <div class="terme" id="terme-taqueria">
+          <dt>Taquería</dt>
+          <dd class="terme-pays">Mexique</dd>
+          <dd>Établissement spécialisé dans la vente de tacos.</dd>
+        </div>
+        <div class="terme" id="terme-taquero">
+          <dt>Taquero</dt>
+          <dd class="terme-pays">Mexique</dd>
+          <dd>Personne spécialisée dans la préparation et la vente de tacos.</dd>
+        </div>
+        <div class="terme" id="terme-teff">
+          <dt>Teff</dt>
+          <dd class="terme-pays">Éthiopie</dd>
+          <dd>Céréale à très petits grains utilisée notamment dans la fabrication de l’injera.</dd>
+        </div>
+        <div class="terme" id="terme-teranga">
+          <dt>Teranga</dt>
+          <dd class="terme-pays">Sénégal</dd>
+          <dd>Valeur culturelle associée à l’hospitalité, au partage et à la générosité.</dd>
+        </div>
+        <div class="terme" id="terme-torrefaction">
+          <dt>Torréfaction</dt>
+          <dd>Technique consistant à chauffer un aliment à sec afin de développer ses arômes.</dd>
+        </div>
+        <div class="terme" id="terme-tortilla">
+          <dt>Tortilla</dt>
+          <dd class="terme-pays">Mexique, Amérique centrale</dd>
+          <dd>Fine galette généralement préparée à partir de farine de maïs ou de blé.</dd>
+        </div>
+        <div class="terme" id="terme-trompo">
+          <dt>Trompo</dt>
+          <dd class="terme-pays">Mexique</dd>
+          <dd>Littéralement « toupie ». Broche verticale rotative utilisée pour la cuisson des tacos al pastor.</dd>
+        </div>
+        <div class="terme" id="terme-ugali">
+          <dt>Ugali</dt>
+          <dd class="terme-pays">Kenya</dd>
+          <dd>Pâte épaisse généralement préparée à partir de farine de maïs.</dd>
+        </div>
+        <div class="terme" id="terme-wasabi">
+          <dt>Wasabi</dt>
+          <dd class="terme-pays">Japon</dd>
+          <dd>Condiment japonais caractérisé par sa saveur piquante.</dd>
+        </div>
+        <div class="terme" id="terme-wat">
+          <dt>Wat</dt>
+          <dd class="terme-pays">Éthiopie</dd>
+          <dd>Terme amharique désignant une famille de préparations mijotées en sauce.</dd>
+        </div>
+        <div class="terme" id="terme-wigilia">
+          <dt>Wigilia</dt>
+          <dd class="terme-pays">Pologne</dd>
+          <dd>Nom donné au réveillon de Noël dans la tradition polonaise.</dd>
+        </div>
+        <div class="terme" id="terme-xawaash">
+          <dt>Xawaash</dt>
+          <dd class="terme-pays">Somalie</dd>
+          <dd>Mélange d’épices somalien comprenant notamment du cumin, de la coriandre et de la cardamome.</dd>
+        </div>
+      </dl>
+      <p id="aucun-resultat" hidden>Aucun terme ne correspond à votre recherche.</p>
+    </main>
+
+    <footer class="pied">
+      <a href="index.html">Taste the World – retour à la carte</a>
+    </footer>
+
+    <script src="js/glossaire.js"></script>
+  </body>
+</html>
